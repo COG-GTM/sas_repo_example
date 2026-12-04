@@ -15,7 +15,7 @@
 
 # Loading R packages
 
-> Note: R version 4.1 or later is required (current `devtools` and the MEPS package both need R 4.1 or later).
+> Note: R version 4.2 or later is required (current `readxl` needs R 4.2; `devtools` and the MEPS package need R 4.1).
 
 > **Linux users:** on Linux, `install.packages` builds packages from source, and `devtools` and `tidyverse` fail to install (for example "Configuration failed because libcurl was not found") unless these system libraries are installed first. On Debian/Ubuntu:
 > ``` sh
