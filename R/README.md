@@ -15,7 +15,15 @@
 
 # Loading R packages
 
-> Note: R version 4.0.4 or later is recommended.
+> Note: R version 4.2 or later is required (current `readxl` needs R 4.2; `devtools` and the MEPS package need R 4.1).
+
+> **Linux users:** on Linux, `install.packages` builds packages from source, and `devtools` and `tidyverse` fail to install (for example "Configuration failed because libcurl was not found") unless these system libraries are installed first. On Debian/Ubuntu:
+> ``` sh
+> sudo apt-get install -y r-base-dev r-recommended libgit2-dev libcurl4-openssl-dev libssl-dev libxml2-dev libuv1-dev libfontconfig1-dev libfreetype6-dev libharfbuzz-dev libfribidi-dev libpng-dev libtiff5-dev libjpeg-dev
+> ```
+> Windows and macOS users get pre-built packages from CRAN and can skip this step.
+>
+> Check `R --version` first: Ubuntu 22.04 and older ship R 4.1 or earlier, below the minimum above, so install a current R from [CRAN's Ubuntu instructions](https://cran.r-project.org/bin/linux/ubuntu/) before running this.
 
 To load and analyze MEPS data in R, additional packages are needed. Packages are sets of R functions that are downloaded and installed into the R system. A package only needs to be installed once per R installation. Typically, this is done with the `install.packages` function to download the package from the internet and store it on your computer. The `library` function needs to be run every time the R session is re-started. Packages are tailor-made to help perform certain statistical, graphical, or data tasks. Since R is used by many analysts, it is typical for only some packages to be loaded for each analysis.
 
@@ -23,6 +31,7 @@ To load and analyze MEPS data in R, additional packages are needed. Packages are
 # Only need to run these once:
   install.packages("foreign")  
   install.packages("devtools")
+  install.packages("remotes")
   install.packages("tidyverse")
   install.packages("readr")
   install.packages("readxl")
@@ -61,11 +70,11 @@ The following table summarizes the recommended functions and R packages needed t
 
 ## All data years: Using the `MEPS` package
 
-The MEPS R Package was created to facilitate loading and manipulation of MEPS PUFs. It can be installed using the following commands:
+The MEPS R Package was created to facilitate loading and manipulation of MEPS PUFs. It can be installed from GitHub with the `remotes` package (`devtools` 2.5.0 and later no longer installs `remotes`, so `devtools::install_github` stops with 'The package "remotes" is required'):
 ``` r
-library(devtools)
+install.packages("remotes") # only needed once
 
-install_github("e-mitchell/meps_r_pkg/MEPS")
+remotes::install_github("e-mitchell/meps_r_pkg/MEPS")
 library(MEPS)
 ```
 
