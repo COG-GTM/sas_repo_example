@@ -15,7 +15,7 @@
 
 # Loading R packages
 
-> Note: R version 4.0.4 or later is recommended.
+> Note: R version 4.1 or later is required (current `devtools` and the MEPS package both need R 4.1 or later).
 
 > **Linux users:** on Linux, `install.packages` builds packages from source, and `devtools` and `tidyverse` fail to install (for example "Configuration failed because libcurl was not found") unless these system libraries are installed first. On Debian/Ubuntu:
 > ``` sh
