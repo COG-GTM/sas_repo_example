@@ -22,6 +22,8 @@
 > sudo apt-get install -y r-base-dev r-recommended libgit2-dev libcurl4-openssl-dev libssl-dev libxml2-dev libuv1-dev libfontconfig1-dev libfreetype6-dev libharfbuzz-dev libfribidi-dev libpng-dev libtiff5-dev libjpeg-dev
 > ```
 > Windows and macOS users get pre-built packages from CRAN and can skip this step.
+>
+> Check `R --version` first: Ubuntu 22.04 and older ship R 4.1 or earlier, below the minimum above, so install a current R from [CRAN's Ubuntu instructions](https://cran.r-project.org/bin/linux/ubuntu/) before running this.
 
 To load and analyze MEPS data in R, additional packages are needed. Packages are sets of R functions that are downloaded and installed into the R system. A package only needs to be installed once per R installation. Typically, this is done with the `install.packages` function to download the package from the internet and store it on your computer. The `library` function needs to be run every time the R session is re-started. Packages are tailor-made to help perform certain statistical, graphical, or data tasks. Since R is used by many analysts, it is typical for only some packages to be loaded for each analysis.
 
