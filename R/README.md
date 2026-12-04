@@ -19,7 +19,7 @@
 
 > **Linux users:** on Linux, `install.packages` builds packages from source, and `devtools` and `tidyverse` fail to install (for example "Configuration failed because libcurl was not found") unless these system libraries are installed first. On Debian/Ubuntu:
 > ``` sh
-> sudo apt-get install -y libcurl4-openssl-dev libssl-dev libxml2-dev libuv1-dev libfontconfig1-dev libfreetype6-dev libharfbuzz-dev libfribidi-dev libpng-dev libtiff5-dev libjpeg-dev
+> sudo apt-get install -y r-base-dev libgit2-dev libcurl4-openssl-dev libssl-dev libxml2-dev libuv1-dev libfontconfig1-dev libfreetype6-dev libharfbuzz-dev libfribidi-dev libpng-dev libtiff5-dev libjpeg-dev
 > ```
 > Windows and macOS users get pre-built packages from CRAN and can skip this step.
 
